@@ -1,0 +1,19 @@
+.apdisk
+.AppleDB
+.DS_Store
+.LSOverride
+.AppleDouble
+.AppleDesktop
+Temporary Items
+Network Trash Folder
+
+.idea
+.vscode/*
+
+node_modules
+
+cypress/results/*
+cypress/reports/*
+cypress/screenshots/*
+cypress/videos/*
+
